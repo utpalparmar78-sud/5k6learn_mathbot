@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://5k6learn-mathbot.utpalparmar78.workers.dev/sitemap.xml
