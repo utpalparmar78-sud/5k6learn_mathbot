@@ -1,0 +1,7 @@
+# Cloudflare Worker that serves the whole frontend, not just index.html.
+# Deploy from the repository root with: npx wrangler deploy
+name = "5k6learn-mathbot"
+compatibility_date = "2026-12-06"
+
+[assets]
+directory = "./frontend/"
