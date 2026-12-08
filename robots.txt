@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://utpalparmar78-sud.github.io/5k6learn_mathbot/sitemap.xml
